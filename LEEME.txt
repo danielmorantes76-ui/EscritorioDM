@@ -1,0 +1,58 @@
+﻿ESCRITORIO DM 0.6.7
+
+Abrir:        EscritorioDM.exe (no instala nada)
+Salir:        menú DM (arriba a la izquierda) > Salir y volver al escritorio de Windows
+EMERGENCIA:   Ctrl + Alt + F12, o doble clic en "Restaurar barra.bat"
+
+ESCRITORIO
+Tecla Windows          Inicio a pantalla completa; escribe para buscar ("150 psi a bar", "12*(3+4)", "15% de 200")
+                       rueda o flechas: otra página | clic derecho: ocultar, fijar al dock
+Windows + E            Archivos
+Esquina sup. izq.      todas las ventanas a la vez
+Clic en el reloj       calendario y horas del mundo
+Flecha ^               programas en segundo plano: clic, doble clic y clic derecho como en Windows
+Red / volumen          centro de control | rueda: volumen | clic central: silenciar
+Dock                   clic derecho: opciones | arrastrar: ordenar o fijar | clic central: otra ventana
+
+Alt + Tab              cambiar de ventana
+Otra pantalla          al conectarla aparecen sola su barra y su dock (Ajustes > Dock)
+Relojes                clic derecho sobre ellos: quitar, agregar u ocultar
+Iconos                 clic derecho en el fondo: ocultarlos todos
+Supr sobre un icono    quitarlo solo de aquí (el archivo sigue) o mandarlo a la papelera
+Carpetas               clic derecho: círculos de color | color general en Ajustes > Apariencia
+Papelera               es la de Windows: arrastra archivos a su icono del dock para borrarlos
+
+WIDGETS
+Poner                  clic derecho en el escritorio > Widgets...
+Mover                  arrástralos; los iconos les hacen lugar
+Clic derecho           tamaño, color, transparencia, disco o ciudad, quitar
+Doble clic             abre el detalle (Administrador de tareas, calendario, disco)
+
+SONIDO (centro de control > botón junto al volumen)
+Por programa           arrastra su renglón; clic en su icono lo silencia
+Ecualizador            arrastra los puntos, o elige un ajuste sugerido en el nombre azul
+                       necesita Equalizer APO (gratis): el botón "Activar..." lleva a su página
+
+CALENDARIO
+Doble clic en un día   evento nuevo             Clic en un evento  editarlo
+Semana                 arrastra para mover un evento de hora o de día
+Festivos               los del país de tu Windows, sin internet (hasta 2036); se cambia en Ajustes
+Tus eventos            %APPDATA%\EscritorioDM\eventos.json
+
+GRUPOS (como las carpetas del iPhone)
+Crear                  clic derecho en un programa del dock > Crear grupo con este
+Agregar                arrastra archivos o programas al grupo, o clic derecho > Mover a...
+Ordenar                arrastra los iconos dentro del grupo
+Separadores            botón + del grupo > Agregar separador (clic en el nombre para cambiarlo)
+
+ARCHIVOS
+Espacio                vista rápida             F2        cambiar nombre
+Ctrl+1 / Ctrl+2        iconos / lista           Supr      a la papelera
+Ctrl+F                 buscar (y subcarpetas)   Ctrl+L    escribir la ruta
+Ctrl+N                 ventana nueva            Ctrl+Mayús+N  carpeta nueva
+Alt+flechas            atrás, adelante, subir   Ctrl+H    ver ocultos
+Clic derecho > Más opciones de Windows: el menú de siempre (7-Zip, antivirus, CAD…)
+
+Tu logo:      guarda un logo.png junto al programa y reemplaza las letras DM
+Modificar:    edita los archivos de "src" y ejecuta Compilar.bat (usa el compilador que trae Windows)
+Ajustes:      %APPDATA%\EscritorioDM\config.json     Errores: errores.log en esa carpeta
